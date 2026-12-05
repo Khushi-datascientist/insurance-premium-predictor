@@ -17,7 +17,7 @@ An end-to-end machine-learning project that predicts a person's **insurance prem
 
 Insurers decide premiums using a person's health, lifestyle and demographic risk factors. This project turns raw inputs (age, weight, height, income, smoking status, city, occupation) into engineered risk features and uses them to classify the expected premium category, exposing the result through a validated REST API and a simple web UI.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Given a person's details, predict which insurance premium category they fall into:
 
@@ -27,14 +27,14 @@ Given a person's details, predict which insurance premium category they fall int
 
 ##  Features
 
-- 🧮 **Feature engineering** from raw inputs: BMI, age group, lifestyle risk and city tier
-- 🤖 **Random Forest pipeline** (one-hot encoding + classifier) saved as a single `model.pkl`
-- ✅ **Input validation** with Pydantic (age, height and weight ranges, allowed occupations, automatic city-name cleaning)
-- 🚀 **FastAPI backend** with `/`, `/health` and `/predict` endpoints and auto-generated Swagger docs
-- 📊 **Rich predictions**: predicted category, confidence score and per-class probabilities
-- 🖥️ **Streamlit frontend** for non-technical users
-- 🐳 **Dockerfile** for one-command API deployment
-- 📓 **Full training notebook** covering exploration, feature engineering and model fitting
+-  **Feature engineering** from raw inputs: BMI, age group, lifestyle risk and city tier
+-  **Random Forest pipeline** (one-hot encoding + classifier) saved as a single `model.pkl`
+-  **Input validation** with Pydantic (age, height and weight ranges, allowed occupations, automatic city-name cleaning)
+-  **FastAPI backend** with `/`, `/health` and `/predict` endpoints and auto-generated Swagger docs
+-  **Rich predictions**: predicted category, confidence score and per-class probabilities
+-  **Streamlit frontend** for non-technical users
+-  **Dockerfile** for one-command API deployment
+-  **Full training notebook** covering exploration, feature engineering and model fitting
 
 ##  Tech Stack
 
