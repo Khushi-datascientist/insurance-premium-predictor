@@ -1,4 +1,4 @@
-# 🏥 Insurance Premium Category Predictor
+# Insurance Premium Category Predictor
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -13,7 +13,7 @@ An end-to-end machine-learning project that predicts a person's **insurance prem
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Insurers decide premiums using a person's health, lifestyle and demographic risk factors. This project turns raw inputs (age, weight, height, income, smoking status, city, occupation) into engineered risk features and uses them to classify the expected premium category, exposing the result through a validated REST API and a simple web UI.
 
@@ -25,7 +25,7 @@ Given a person's details, predict which insurance premium category they fall int
 - **Medium** — moderate-risk profile
 - **High** — higher-risk profile
 
-## ✨ Features
+##  Features
 
 - 🧮 **Feature engineering** from raw inputs: BMI, age group, lifestyle risk and city tier
 - 🤖 **Random Forest pipeline** (one-hot encoding + classifier) saved as a single `model.pkl`
@@ -36,7 +36,7 @@ Given a person's details, predict which insurance premium category they fall int
 - 🐳 **Dockerfile** for one-command API deployment
 - 📓 **Full training notebook** covering exploration, feature engineering and model fitting
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Category | Tools |
 | --- | --- |
@@ -48,7 +48,7 @@ Given a person's details, predict which insurance premium category they fall int
 | Deployment | Docker |
 | Dev environment | Jupyter Notebook |
 
-## 📂 Dataset
+##  Dataset
 
 `data/insurance_350_records.csv` — 350 records.
 
@@ -70,7 +70,7 @@ Given a person's details, predict which insurance premium category they fall int
 | Duplicate rows | 0 |
 | Class balance | Low 245 (70.0%) · Medium 82 (23.4%) · High 23 (6.6%) — **imbalanced** |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 insurance-premium-predictor/
@@ -102,7 +102,7 @@ insurance-premium-predictor/
     └── ml.ipynb                    # EDA, feature engineering, model training
 ```
 
-## 🧪 Step 1 — Feature Engineering
+##  Step 1 — Feature Engineering
 
 The API computes the same four features the model was trained on, directly from the raw request (`schema/user_input.py`):
 
@@ -167,7 +167,7 @@ Valid `occupation` values: `government_job`, `teacher`, `retired`, `business_own
 
 Invalid input (for example an unknown occupation or an age of 0) is rejected with a `422` validation error before it reaches the model.
 
-## 🖥️ Step 4 — Streamlit App
+##  Step 4 — Streamlit App
 
 - Number inputs for age, weight, height and income, a smoker selector, a city box and an occupation dropdown
 - One click to call the API and display the predicted premium category
@@ -214,7 +214,7 @@ To retrain the model, run `notebooks/ml.ipynb` and move the generated `model.pkl
 
 > `model.pkl` was trained with **scikit-learn 1.8.0**, so `requirements.txt` pins that exact version. Loading it with a different version can break or give wrong results.
 
-## ⚠️ Known Limitations (read this)
+##  Known Limitations (read this)
 
 1. **Small dataset.** The model is trained on only 350 records and evaluated on 70, so reported accuracy is a rough estimate with high variance.
 2. **Class imbalance.** 70% of records are `Low`. Always predicting `Low` would already score about 70%, so the 74.3% test accuracy is only modestly above that baseline. Per-class precision and recall (especially for the rare `High` class, 23 records) have not been evaluated yet.
